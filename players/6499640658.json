@@ -2,7 +2,7 @@
     "character_name": "Murdock",
     "class": "mago",
     "level": 23,
-    "xp": 3053,
+    "xp": 3224,
     "max_hp": 155,
     "current_hp": 171,
     "attack": 83,
@@ -10,7 +10,7 @@
     "initiative": 27,
     "luck": 28,
     "stat_points": 0,
-    "energy": 35,
+    "energy": 30,
     "max_energy": 20,
     "party_id": null,
     "profession": {
@@ -19,12 +19,12 @@
         "xp": 600
     },
     "inventory": {
-        "cristal_de_abertura": 3,
-        "ectoplasma": 225,
+        "cristal_de_abertura": 1,
+        "ectoplasma": 227,
         "madeira_rara": 17,
         "seiva_de_ent": 113,
         "esporo_de_cogumelo": 31,
-        "joia_da_criacao": 46,
+        "joia_da_criacao": 47,
         "couro_de_lobo_alfa": 163,
         "pedra_do_aprimoramento": 22,
         "cajado_fragil": 16,
@@ -96,7 +96,7 @@
             "rarity": "comum",
             "upgrade_level": 7,
             "durability": [
-                14,
+                17,
                 20
             ],
             "enchantments": {
@@ -128,7 +128,7 @@
             "rarity": "comum",
             "upgrade_level": 7,
             "durability": [
-                14,
+                4,
                 20
             ],
             "enchantments": {
@@ -175,7 +175,7 @@
         "essencia_encanto": 3,
         "emblema_mago": 2,
         "manto_eterno": 4,
-        "madeira": 23,
+        "madeira": 24,
         "emblema_assassino": 1,
         "b21f29ea-2423-4867-8bd7-00c8abab505e": {
             "uuid": "92b2523b-10cd-41b1-876c-0d98b46c9fe4",
@@ -183,7 +183,7 @@
             "rarity": "comum",
             "upgrade_level": 7,
             "durability": [
-                14,
+                4,
                 20
             ],
             "enchantments": {
@@ -232,7 +232,7 @@
             "rarity": "bom",
             "upgrade_level": 2,
             "durability": [
-                14,
+                4,
                 20
             ],
             "enchantments": {
@@ -276,7 +276,7 @@
             ]
         },
         "fio_de_prata": 1,
-        "pergaminho_durabilidade": 9
+        "pergaminho_durabilidade": 8
     },
     "equipment": {
         "arma": "2042976c-5f79-4efe-83b3-54c8c112e788",
@@ -296,7 +296,7 @@
     },
     "premium_tier": "lenda",
     "premium_expires_at": "2025-10-21T22:12:06.398451+00:00",
-    "gold": 35535,
+    "gold": 35542,
     "pvp_points": 4050,
     "pvp_history": [
         {
@@ -647,7 +647,7 @@
             "resultado": "derrota"
         }
     ],
-    "energy_last_ts": "2025-09-27T04:09:00.060557+00:00",
+    "energy_last_ts": "2025-09-27T18:17:57.937038+00:00",
     "last_chat_id": 6499640658,
     "invested": {
         "hp": 0,

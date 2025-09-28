@@ -2,7 +2,7 @@
     "character_name": "Bastos ADM",
     "class": "Samurai",
     "level": 30,
-    "xp": 3068,
+    "xp": 3094,
     "max_hp": 253,
     "current_hp": 280,
     "attack": 73,
@@ -12,7 +12,7 @@
     "stat_points": 4,
     "energy": 35,
     "max_energy": 20,
-    "gold": 31706,
+    "gold": 31707,
     "gems": 9999,
     "premium_tier": "lenda",
     "premium_expires_at": "2025-10-16T00:00:29.689573+00:00",
@@ -51,7 +51,7 @@
         "coracao_de_magma": 5,
         "carapaca_de_pedra": 30,
         "minerio_de_ferro": 18,
-        "madeira": 266,
+        "madeira": 267,
         "pena": 243,
         "asa_de_morcego": 64,
         "engrenagem_usada": 6,
@@ -67,7 +67,7 @@
             "rarity": "bom",
             "upgrade_level": 25,
             "durability": [
-                682,
+                681,
                 1020
             ],
             "enchantments": {
@@ -688,7 +688,7 @@
         "action": "idle"
     },
     "last_chat_id": 7262799478,
-    "energy_last_ts": "2025-09-27T02:20:26.096291+00:00",
+    "energy_last_ts": "2025-09-27T17:10:08.698902+00:00",
     "invested": {
         "hp": 0,
         "attack": 0,
